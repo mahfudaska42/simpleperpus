@@ -1,0 +1,12 @@
+# CodeIgniter 4 gitignore
+/vendor/
+/writable/*
+!/writable/.gitkeep
+/public/storage/*
+.env
+env
+.phpunit.result.cache
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
